@@ -28,7 +28,7 @@ const WRITING = [
     title: "Replicating an rTMS biomarker, and catching a circular result",
     date: "2026",
     summary:
-      "A widely cited connectivity biomarker for rTMS response in depression doesn't replicate, and the dataset's best-looking accuracy comes from circular feature selection.",
+      "A widely cited connectivity biomarker for rTMS response in depression doesn't replicate, and the dataset's best-looking accuracy is inflated by circular feature selection.",
   },
 ];
 
